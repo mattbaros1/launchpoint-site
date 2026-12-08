@@ -19,6 +19,10 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-GKVMC54VS7');
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="https://calendar.app.google/"]');
+    if (a) gtag('event', 'book_call', { button_text: a.textContent.trim(), transport_type: 'beacon' });
+  });
 </script>
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
