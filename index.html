@@ -139,6 +139,25 @@ section{padding:5.5rem 0}
 .ai-uses strong{display:block;color:var(--white);font-weight:700}
 .ai-band .glow{position:absolute;left:-10rem;bottom:-16rem;width:34rem;height:34rem;border-radius:50%;border:40px solid rgba(82,155,68,.22);z-index:0}
 
+/* Stat band */
+.stat-band{padding:2.5rem 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--white)}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem 3rem;margin:0}
+.stats div{border-left:3px solid var(--blue);padding-left:1.1rem}
+.stats div:nth-child(2){border-left-color:var(--green)}
+.stats div:nth-child(3){border-left-color:var(--blue-deep)}
+.stats dt{font-family:var(--display);font-weight:700;font-size:clamp(1.7rem,3vw,2.4rem);line-height:1.1;color:var(--blue-deep);letter-spacing:-0.02em}
+.stats dd{margin:.35rem 0 0;font-size:1rem;color:#4A5D72}
+
+/* Results */
+.results{padding-bottom:3.5rem}
+.result-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem;list-style:none;margin:0;padding:0}
+.result-grid li{border:1px solid var(--line);border-radius:14px;padding:1.9rem 1.9rem 1.7rem;background:var(--white);position:relative}
+.result-grid li::before{content:"";position:absolute;left:1.9rem;top:0;width:3.5rem;height:4px;border-radius:0 0 3px 3px;background:var(--blue)}
+.result-grid li:nth-child(even)::before{background:var(--green)}
+.result-grid .big{display:block;font-family:var(--display);font-weight:700;font-size:clamp(2rem,3.4vw,2.6rem);line-height:1;color:var(--blue-deep);letter-spacing:-0.02em;margin-bottom:.9rem}
+.result-grid h3{font-size:1.25rem;margin-bottom:.55rem}
+.result-grid p{margin:0;color:#33475E}
+
 /* Clients */
 .clients{padding:3.5rem 0;background:var(--white);border-bottom:1px solid var(--line)}
 .clients h2{font-size:.95rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#5A6C80;text-align:center;margin-bottom:2rem}
@@ -184,6 +203,9 @@ footer a{color:#5A6C80}
   .head-links .btn{font-size:.9rem;padding:.5rem .9rem}
   .hero{padding:2.5rem 0 5rem}
   .arcs{right:-40vw;top:auto;bottom:-6rem;width:120vw;opacity:.35}
+  .result-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr}
+  .stat-band{padding:2rem 0}
   .niche .grid,.offer,.ai-band .grid,.about .grid,.contact .inner{grid-template-columns:1fr}
   .offer ul{margin-left:1.4rem}
   .steps{grid-template-columns:1fr;gap:2rem}
@@ -226,6 +248,16 @@ footer a{color:#5A6C80}
       <a class="btn btn-primary" href="https://calendar.app.google/vVxT6Zfib7VgYdxc6" target="_blank" rel="noopener">Book a 30-minute call</a>
       <a class="btn btn-quiet" href="#services">See how I help</a>
     </div>
+  </div>
+</section>
+
+<section class="stat-band" aria-label="At a glance">
+  <div class="wrap">
+    <dl class="stats">
+      <div><dt>20+ years</dt><dd>serving direct-selling companies</dd></div>
+      <div><dt>350,000+</dt><dd>distributor accounts migrated in one cutover</dd></div>
+      <div><dt>17 countries</dt><dd>supported by systems I've led</dd></div>
+    </dl>
   </div>
 </section>
 
@@ -335,6 +367,37 @@ footer a{color:#5A6C80}
         <li><strong>Operations and reporting</strong>Less manual work in finance, fulfillment, and the reports leadership asks for every week.</li>
       </ul>
     </div>
+  </div>
+</section>
+
+<section id="results" class="results" aria-labelledby="results-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="results-title">What I've delivered</h2>
+      <p>A few examples from direct-selling companies and the software firms that serve them. More detail is on <a href="https://www.linkedin.com/in/mattbaros" target="_blank" rel="noopener">my LinkedIn</a>.</p>
+    </div>
+    <ul class="result-grid">
+      <li>
+        <span class="big">16 weeks</span>
+        <h3>A full platform migration on a tight timeline</h3>
+        <p>Moved 100,000+ customer accounts, 350,000+ distributor accounts, and 1.5 million+ orders onto new systems across 5 markets and 4 languages.</p>
+      </li>
+      <li>
+        <span class="big">17 countries</span>
+        <h3>Technology built for international growth</h3>
+        <p>Expanded infrastructure to support 9 offices across 17 countries, including new payment processing, cross-border logistics, and a move to Shopify for e-commerce.</p>
+      </li>
+      <li>
+        <span class="big">2&times; growth</span>
+        <h3>A core platform rebuilt mid-hypergrowth</h3>
+        <p>Led the replacement of a company's custom software, from architecture through deployment, while the business doubled its revenue in a year.</p>
+      </li>
+      <li>
+        <span class="big">4 countries</span>
+        <h3>An international software launch</h3>
+        <p>Launched distributor software and social marketing tools in two international offices of a global beauty company, coordinating multiple business divisions and vendors.</p>
+      </li>
+    </ul>
   </div>
 </section>
 
