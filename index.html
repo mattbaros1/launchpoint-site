@@ -139,6 +139,26 @@ section{padding:5.5rem 0}
 .ai-uses strong{display:block;color:var(--white);font-weight:700}
 .ai-band .glow{position:absolute;left:-10rem;bottom:-16rem;width:34rem;height:34rem;border-radius:50%;border:40px solid rgba(82,155,68,.22);z-index:0}
 
+/* Clients */
+.clients{padding:3.5rem 0;background:var(--white);border-bottom:1px solid var(--line)}
+.clients h2{font-size:.95rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#5A6C80;text-align:center;margin-bottom:2rem}
+.marquee{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.logo-track{display:flex;width:max-content;list-style:none;margin:0;padding:0}
+.logo-track li{flex:none;display:flex;align-items:center;justify-content:center;height:56px;padding:0 2.5rem}
+.logo-track img{height:var(--h,32px);width:auto;filter:grayscale(1);opacity:.75;transition:filter .2s,opacity .2s}
+.logo-track li:hover img{filter:none;opacity:1}
+.logo-track .wordmark{font-family:var(--display);font-weight:600;font-size:1.5rem;letter-spacing:-.01em;color:#7A8592;white-space:nowrap}
+@media (prefers-reduced-motion:no-preference){
+  .logo-track{animation:logo-scroll 40s linear infinite}
+  .marquee:hover .logo-track{animation-play-state:paused}
+}
+@keyframes logo-scroll{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){
+  .marquee{-webkit-mask-image:none;mask-image:none}
+  .logo-track{width:auto;flex-wrap:wrap;justify-content:center;row-gap:1.5rem}
+  .logo-track .dup{display:none}
+}
+
 /* About */
 .about .grid{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:3rem 4rem;align-items:start}
 .about h2{font-size:clamp(2rem,3.6vw,2.9rem)}
@@ -169,6 +189,8 @@ footer a{color:#5A6C80}
   .offer ul{margin-left:1.4rem}
   .steps{grid-template-columns:1fr;gap:2rem}
   section{padding:4rem 0}
+  .clients{padding:2.75rem 0}
+  .logo-track li{padding:0 1.6rem}
 }
 </style>
 </head>
@@ -314,6 +336,34 @@ footer a{color:#5A6C80}
         <li><strong>Operations and reporting</strong>Less manual work in finance, fulfillment, and the reports leadership asks for every week.</li>
       </ul>
     </div>
+  </div>
+</section>
+
+<section class="clients" aria-labelledby="clients-title">
+  <div class="wrap">
+    <h2 id="clients-title">Companies I've worked with</h2>
+  </div>
+  <div class="marquee">
+    <ul class="logo-track">
+      <li><img src="assets/clients/newulife.svg" alt="New U Life" style="--h:30px"></li>
+      <li><img src="assets/clients/nuskin.svg" alt="Nu Skin" style="--h:26px"></li>
+      <li><img src="assets/clients/natura.svg" alt="Natura" style="--h:34px"></li>
+      <li><img src="assets/clients/senegence.png" alt="SeneGence" style="--h:46px"></li>
+      <li><img src="assets/clients/sendoutcards.png" alt="SendOutCards" style="--h:27px"></li>
+      <li><span class="wordmark">Neways</span></li>
+      <li><img src="assets/clients/bydesign.webp" alt="ByDesign Technologies" style="--h:46px"></li>
+      <li><span class="wordmark">NetSteps</span></li>
+      <li><img src="assets/clients/solutionstream.png" alt="SolutionStream" style="--h:30px"></li>
+      <li class="dup" aria-hidden="true"><img src="assets/clients/newulife.svg" alt="" style="--h:30px"></li>
+      <li class="dup" aria-hidden="true"><img src="assets/clients/nuskin.svg" alt="" style="--h:26px"></li>
+      <li class="dup" aria-hidden="true"><img src="assets/clients/natura.svg" alt="" style="--h:34px"></li>
+      <li class="dup" aria-hidden="true"><img src="assets/clients/senegence.png" alt="" style="--h:46px"></li>
+      <li class="dup" aria-hidden="true"><img src="assets/clients/sendoutcards.png" alt="" style="--h:24px"></li>
+      <li class="dup" aria-hidden="true"><span class="wordmark">Neways</span></li>
+      <li class="dup" aria-hidden="true"><img src="assets/clients/bydesign.webp" alt="" style="--h:46px"></li>
+      <li class="dup" aria-hidden="true"><span class="wordmark">NetSteps</span></li>
+      <li class="dup" aria-hidden="true"><img src="assets/clients/solutionstream.png" alt="" style="--h:30px"></li>
+    </ul>
   </div>
 </section>
 
